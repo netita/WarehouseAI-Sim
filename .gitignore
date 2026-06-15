@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Runtime state — written every second by the simulator, not source
+simulation_state.json
+commands.json
+tasks.json
+heatmap_data.json
+analytics_data.json
+sim_speed.json
+
+# Secrets
+.env
+*.env
